@@ -1,0 +1,20 @@
+# Files the widget writes next to itself at runtime: they hold local paths, usage history and settings
+claude_usage_cache_v2.json
+claude_usage_cache*.json
+claude_limits.json
+claude_limits.tmp
+widget_config.json
+
+# amsc_tasks.py answers and call log
+results/
+
+# Shortcuts hold local paths and the computer name
+*.lnk
+
+# Secrets, in case one is ever kept here
+.env
+*.token
+
+# Python
+__pycache__/
+*.pyc
